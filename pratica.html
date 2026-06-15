@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratica Laboratorial</title>
+</head>
+<body>
+    <header>
+        <h1>Futebol Brasileiro - Ranking de Títulos</h1>
+        <p>Os maiores campeões nacionais do Brasil.</p>
+        <nav>
+            <h3>Menu de Navegação</h3>
+            <ul>
+                <li><a href="#ranking">Ranking de Títulos</a></li>
+                <li><a href="#cadastro">Cadastrar Jogador</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+    <main>
+        <section id="ranking">
+            <h2>Classificação de Títulos Nacionais</h2>
+            <p>Ranking dos clubes brasileiros com mais títulos do Campeonato Brasileiro</p>
+            <table border="1" cellpadding="10" cellspacing="0">
+                <tr>
+                    <th>Posição</th>
+                    <th>Escudo</th>
+                    <th>Time</th>
+                    <th align="center">Títulos Brasileiros</th>
+                    <th align="center">Copa do Brasil</th>
+                    <th align="center">Total</th>
+                </tr>
+
+                <tr>
+                    <td>1º</td>
+                    <td><img src="maiorCampeao.png" width="50" alt="Escudo do Palmeiras"></td>
+                    <td>Palmeiras</td>
+                    <td align="center">12</td>
+                    <td align="center">4</td>
+                    <td align="center">16</td>
+                </tr>
+
+                <tr>
+                    <td>2º</td>
+                    <td><img src="time2.png" width="50" alt="Escudo do Flamengo"></td>
+                    <td>Flamengo</td>
+                    <td align="center">8*</td>
+                    <td align="center">5</td>
+                    <td align="center">13</td>
+                </tr>
+                <tr>
+                    <td>3º</td>
+                    <td><img src="time3.png" width="50" alt="Escudo do Corinthians" style="transform: rotate(180deg);"></td>
+                    <td>Corinthians</td>
+                    <td align="center">7</td>
+                    <td align="center">4</td>
+                    <td align="center">11</td>
+                </tr>
+                <tr>
+                    <td>4º</td>
+                    <td><img src="time4.png" width="50" alt="Escudo do Cruzeiro"></td>
+                    <td>Cruzeiro</td>
+                    <td align="center">4</td>
+                    <td align="center">6</td>
+                    <td align="center">10</td>
+                </tr>
+                                
+                <tr>
+                    <td>5º</td>
+                    <td><img src="time5.png" width="50" alt="Escudo do Santos"></td>
+                    <td>Santos</td>
+                    <td align="center">8</td>
+                    <td align="center">1</td>
+                    <td align="center">9</td>
+                </tr>                
+                <tr>
+                    <td>6º</td>
+                    <td><img src="time7.png" width="50" alt="Escudo do São Paulo"></td>
+                    <td>São Paulo</td>
+                    <td align="center">6</td>
+                    <td align="center">1</td>
+                    <td align="center">7</td>
+                </tr>                
+                <tr>
+                    <td>7º</td>
+                    <td><img src="time6.png" width="50" alt="Escudo do Grêmio"></td>
+                    <td>Grêmio</td>
+                    <td align="center">2</td>
+                    <td align="center">5</td>
+                    <td align="center">7</td>
+                </tr>                
+                <tr>
+                    <td>8º</td>
+                    <td><img src="time9.png" width="50" alt="Escudo do Vasco da Gama"></td>
+                    <td>Vasco da Gama</td>
+                    <td align="center">4</td>
+                    <td align="center">1</td>
+                    <td align="center">5</td>
+                </tr>                
+                <tr>
+                    <td>9º</td>
+                    <td><img src="time10.png" width="50" alt="Escudo do Fluminense"></td>
+                    <td>Fluminense</td>
+                    <td align="center">4</td>
+                    <td align="center">1</td>
+                    <td align="center">5</td>
+                </tr>                
+                <tr>
+                    <td>10º</td>
+                    <td><img src="time8.png" width="50" alt="Escudo do Atlético Mineiro"></td>
+                    <td>Atlético Mineiro</td>
+                    <td align="center">3</td>
+                    <td align="center">2</td>
+                    <td align="center">5</td>
+                </tr>
+            </table>    
+        </section>
+        <section id="cadastro">
+            <h2>Cadastro de Jogador</h2>
+            <p>Preencha todos os campos abaixo para cadastrar um novo jogador</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <label for="nome">Nome Completo:</label><br>
+                    <input type="text" name="nome"><br><br>
+                    
+                    <label for="email">E-mail:</label><br>
+                    <input type="email" name="email"><br><br>
+                    
+                    <label>Senha:</label><br>
+                    <input type="password"><br><br>
+                    
+                    <label>Data de Nascimento:</label><br>
+                    <input type="date"><br><br>
+                    
+                    <label>Idade:</label><br>
+                    <input type="number"><br><br>
+                    
+                    <label>Altura (em metros):</label><br>
+                    <input type="number" step="0.01"><br><br>
+                    
+                    <label>Peso (kg):</label><br>
+                    <input type="range" min="0" max="150"> 75 kg<br><br>
+                    
+                    <label>Telefone:</label><br>
+                    <input type="tel"><br><br>
+                    
+                    <label>Site Pessoal:</label><br>
+                    <input type="url"><br><br>
+                    
+                    <label>Cor Favorita:</label><br>
+                    <input type="color"><br><br>
+                </fieldset>
+                <fieldset>
+                    <legend>Dados Profissionais:</legend>
+                    <label>Selecione o Clube:</label><br>
+                    <select>
+                        <option>-- Escolha um clube --</option>
+                        <option>Palmeiras</option>
+                        <option>Flamengo</option>
+                        <option>Corinthians</option>
+                        <option>Cruzeiro</option>
+                        <option>Santos</option>
+                        <option>São Paulo</option>
+                        <option>Grêmio</option>
+                        <option>Vasco da Gama</option>
+                        <option>Fluminense</option>
+                        <option>Atlético Mineiro</option>
+
+                    </select><br><br>
+                    <label>Posição Principal:</label><br>
+                    <select size="4">
+                        <option>Zagueiro</option>
+                        <option>Lateral</option>
+                        <option>Meio-campo</option>
+                        <option>Atacante</option>
+                    </select><br><br>
+                    <label>Número da Camisa:</label><br>
+                    <input type="number"><br><br>
+                    <label>Salário(R$):</label><br>
+                    <input type="number" placeholder="Ex: 50000"><br><br>
+                    <label>Data de Vencimento do Contrato:</label><br>
+                    <input type="date"><br><br>
+                    <label>Horário de Treino Preferido:</label><br>
+                    <input type="time"><br><br>
+                    <label>Data e Hora da Última Partida:</label><br>
+                    <input type="datetime-local"><br><br>
+                    <label>Mês/Ano de Contratação:</label><br>
+                    <input type="month"><br><br>
+                    <label>Semana de Folga:</label><br>
+                    <input type="week"><br><br>
+
+
+                </fieldset>
+                <fieldset>
+                    <legend>Características</legend>
+                    <label><strong>Pé Dominante:</strong></label><br>
+                    <input type="radio" name="pe" id="x1" value="destro"> Destro<br> 
+                    <input type="radio" name="pe"id="x2" value="canhoto"> Canhoto<br>
+                    <input type="radio" name="pe" id="x3" value="ambidestro"> Ambidestro<br><br>
+                    <label><strong>Habilidades Especiais:</strong></label><br>
+                    <input type="checkbox"> Cobrador de Faltas<br>
+                    <input type="checkbox"> Cobrador de Pênaltis<br>
+                    <input type="checkbox"> Potencial Capitão<br>
+                    <input type="checkbox"> Convocável para Seleção<br><br>
+                    <label>Biografia do Jogador:</label><br>
+                    <textarea rows="4" cols="40" placeholder="Escreva uma breve biografia do jogador..."></textarea><br><br>
+                    <label>Upload de Foto do Jogador:</label><br>
+                    <input type="file"><br><br>
+                    <label>Pesquisar Estatísticas</label><br>
+                    <input type="search" placeholder="Digite para buscar..."><br><br>
+
+                </fieldset>
+                <br>
+                <input type="submit" value="Cadastrar Jogador">
+                <input type="reset" value="Limpar Formulário">
+                <input type="button" value="Ajuda">
+            </form>
+        </section>
+    </main>
+    <footer align="center">
+        <p>Ciência da Computação - IFBA</p>
+        <p>© 2026.1 - Todos os direitos reservados</p>
+
+    </footer>
+
+</body>
+</html>
